@@ -11,7 +11,7 @@ Cuento con amplia experiencia en desarrollo y arquitectura de software y lideraz
 Te invito a visitar mi perfil y conectar conmigo para intercambiar ideas, experiencias y novedades del mundo IT.
 
 <p align="center">
-  <a href="https://linkedin.com/in/damiancosmelli">
+  <a href="https://linkedin.com/in/damiancosmelli" target="_blank">
     <img src="https://img.shields.io/badge/Visita_mi_perfil_en_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Visita mi perfil de LinkedIn"/>
   </a>
 </p>
