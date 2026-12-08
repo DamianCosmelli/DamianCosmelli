@@ -17,10 +17,10 @@ Te invito a visitar mi perfil y conectar conmigo para intercambiar ideas, experi
 </p>
 
 ## 🧑‍💻 Mis estadisticas
-
-<p align="center">
+ <!-- Se comenta esta linea de datos de perfil por error conocido en politias de Github-->
+<!--<p align="center">
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DamianCosmelli&theme=dracula&name=Damián Cosmelli" width=100%/>
-</p>
+</p> -->
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DamianCosmelli&theme=dracula" width="49%" />
