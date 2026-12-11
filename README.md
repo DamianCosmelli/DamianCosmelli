@@ -14,6 +14,9 @@ Te invito a visitar mi perfil y conectar conmigo para intercambiar ideas, experi
   <a href="https://linkedin.com/in/damiancosmelli" target="_blank">
     <img src="https://img.shields.io/badge/Visita_mi_perfil_en_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Visita mi perfil de LinkedIn"/>
   </a>
+  <a href="https://damiancosmelli.github.io/portfolio/" target="_blank">
+    <img src="https://img.shields.io/badge/Visita_mi_Porfolio-777BB4?style=for-the-badge&logo=linkedin&logoColor=white" alt="Visita mi Portfolio"/>
+  </a>
 </p>
 
 ## 🧑‍💻 Mis estadisticas
